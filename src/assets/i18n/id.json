@@ -1,0 +1,135 @@
+{
+  "welcomeMessage": "Terima kasih telah bergabung, {{ firstName }}! Senang memiliki Anda di sini!",
+  "login": {
+    "username": "Masukkan nama Anda",
+    "password": "Silakan masukkan kata sandi",
+    "forgetpass": "Lupa Kata Sandi",
+    "regist": "Daftar Anggota Baru",
+    "button": "Masuk",
+    "session": "Mulai Perjalanan Perawatan Anda"
+  },
+  "regist": {
+    "already": "Sudah menjadi anggota",
+    "button": "Daftar"
+  },
+  "forget": {
+    "forget": "Lupa kata sandi? Masukkan email untuk mengirim ulang kata sandi",
+    "button": "Kirim",
+    "login": "Masuk"
+  },
+  "signInTitle": "Catatan Perawatan",
+  "dashboardTitle": "Dasbor",
+  "dashboard2Title": "Dasbor 2",
+  "Activity": {
+    "TITLE": "Data Kasus",
+    "SHOW": {
+      "careThePerson": "Silakan pilih orang yang dirawat",
+      "idJoin": "(Gabung tim dengan ID pasien)",
+      "height": "Tinggi badan:",
+      "weight": "Berat badan:",
+      "age": "Usia:",
+      "ageNull": "Kosong",
+      "eat": "Makan",
+      "record": "Catatan",
+      "water": "Asupan cairan",
+      "toilet": "Buang air",
+      "exercise": "Olahraga",
+      "vital": "Tanda vital",
+      "handover": "Serah terima perawatan",
+      "disease": "Penyakit utama",
+      "": "",
+      "": "",
+      "": "",
+      "COMPONENT": {
+        "activity": {
+          "exercise": "Catat olahraga, total waktu olahraga {{howLong}} menit",
+          "water": "Catat asupan air, total asupan air {{volume}} ml",
+          "meal": "Catat makan, {{mealType}} total {{volume}} kal",
+          "toilet": "Catat ekskresi, warna urin {{urineColor}}, volume urin {{urineVolume}} ml , warna tinja {{stoolColor}}, volume tinja {{stoolVolume}} (g)"
+        }
+      }
+    },
+    "ADD": {
+      "form-header": "Pengisian Formulir Dukungan Mandiri",
+      "exercise": "Olahraga (menit):",
+      "water": "Asupan air (ml):",
+      "meal-type": "Jenis makanan:",
+      "meal-volume": "Jumlah makanan (kal):",
+      "urine-color": "Warna urin:",
+      "urine-volume": "Volume urin (ml):",
+      "stool-color": "Warna tinja:",
+      "stool-volume": "Volume tinja (g):",
+      "recordDate": "Waktu pencatatan:",
+      "button": "Tambah"
+    },
+    "PERSON-ADD": {
+      "header": "Masukkan ID kasus untuk memuat data kasus (jika tidak ada ID, silakan isi formulir di bawah)",
+      "keyIn": "Muat data kasus",
+      "system": "Sebelum menggunakan sistem, harap masukkan data kasus",
+      "name": "Nama kasus",
+      "height": "Tinggi badan",
+      "weight": "Berat badan",
+      "birthday": "Tanggal lahir:",
+      "team": "Nama tim",
+      "button": "Tambahkan kasus",
+      "disease": "Penyakit utama"
+    }
+  },
+  "CarePlan": {
+    "TITLE": "Rencana Perawatan"
+  },
+  "Record": "Catatan Kasus",
+  "self": "Pengasuh keluarga",
+  "careGiver": "Petugas perawatan",
+  "registered nurse": "Perawat",
+  "nurse practitioner": "Perawat spesialis",
+  "medical doctor": "Dokter",
+  "pharmacist": "Apoteker",
+  "physical therapist": "Fisioterapis",
+  "respiratory therapist": "Terapis pernapasan",
+  "occupational therapist": "Terapis okupasi",
+  "speech therapist": "Terapis wicara",
+  "radiographer": "Radiografer",
+  "psychologist": "Psikolog",
+  "dietician": "Ahli gizi",
+  "socialWorker": "Pekerja sosial",
+  "paramedic": "Tenaga medis darurat",
+  "others": "Staf lainnya",
+
+  "urine-yellow": "Warna kuning ambar, kuning, atau kuning muda(normal)",
+  "urine-transparent": "Tidak berwarna",
+  "urine-milky": "Putih susu",
+  "urine-whiteSticky": "Lendir putih",
+  "urine-strongBrownColor": "Coklat pekat",
+  "urine-orange": "Oranye, kuning jingga",
+  "urine-tan": "Coklat tua, warna kecap",
+  "urine-red": "Merah (hematuria)",
+  "urine-black": "Hitam",
+  "urine-green": "Hijau, hijau kebiruan",
+  "urine-reddishBrown": "Merah kecoklatan, coklat kehitaman",
+  "urine-purple": "Ungu",
+  "urine-other": "Lainnya",
+
+  "stool-tan": "Coklat kekuningan, coklat, kuning, atau emas(normal)",
+  "stool-green": "Hijau",
+  "stool-tarry": "Feses seperti aspal",
+  "stool-red": "Merah",
+  "stool-surface-blood": "Darah segar di permukaan, bercak darah",
+  "stool-chocolate": "Coklat seperti cokelat",
+  "stool-pus-and-blood": "Nanah dan darah",
+  "stool-brown-black": "Coklat kehitaman",
+  "stool-lightBrown": "Coklat muda",
+  "stool-yellow": "Kuning",
+  "stool-offWhite": "Abu-abu keputihan",
+  "stool-other": "Lainnya",
+
+  "breakfast": "sarapan",
+  "lunch": "makan siang",
+  "dinner": "makan malam",
+  "snack": "camilan",
+
+  "HEADER": {
+    "home": "halaman rumah",
+    "contact": "Saran situs web"
+  }
+}

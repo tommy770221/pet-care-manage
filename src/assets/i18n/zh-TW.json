@@ -1,0 +1,135 @@
+{
+  "welcomeMessage": "謝謝你加入, {{ firstName }}! It's great to have you!",
+  "login": {
+    "username": "輸入你的姓名",
+    "password": "請輸入密碼",
+    "forgetpass": "忘記密碼",
+    "regist": "註冊新會員",
+    "button": "登入",
+    "session": "開啟您的照顧旅程"
+  },
+  "regist": {
+    "already": "已經有會員了",
+    "button": "註冊"
+  },
+  "forget": {
+    "forget": "忘記密碼了嗎?請輸入email重寄密碼",
+    "button": "送出",
+    "login": "登入"
+  },
+  "signInTitle": "照顧筆記本",
+  "dashboardTitle": "儀表板",
+  "dashboard2Title": "儀表板２",
+  "Activity": {
+    "TITLE": "個案資料",
+    "SHOW": {
+      "careThePerson": "請選擇照顧對象",
+      "idJoin": "(病患ID加入團隊用)",
+      "height": "身高：",
+      "weight": "體重：",
+      "age": "年齡：",
+      "ageNull": "空值",
+      "eat": "飲食",
+      "record": "記錄",
+      "water": "水分",
+      "toilet": "排泄",
+      "exercise": "運動",
+      "vital": "生命徵象",
+      "handover": "護理交班",
+      "disease": "主要疾病",
+      "": "",
+      "": "",
+      "": "",
+      "COMPONENT": {
+        "activity": {
+          "exercise": "紀錄運動 總共運動 {{howLong}} 分鐘",
+          "water": "紀錄喝水 總共喝水 {{volume}} ml",
+          "meal": "紀錄用餐 {{mealType}} 總共 {{volume}} cal",
+          "toilet": "紀錄排泄 尿尿顏色 {{urineColor}}  尿量 {{urineVolume}} ml  大便顏色 {{stoolColor}}  大便量 {{stoolVolume}} (g) "
+        }
+      }
+    },
+    "ADD": {
+      "form-header": "自立支援表單填寫",
+      "exercise": "運動(分鐘):",
+      "water": "飲水(ml):",
+      "meal-type": "餐飲類型:",
+      "meal-volume": "餐飲量(cal):",
+      "urine-color": "尿尿顏色:",
+      "urine-volume": "尿尿量(ml):",
+      "stool-color": "大便顏色:",
+      "stool-volume": "大便量(g):",
+      "recordDate": "紀錄時間:",
+      "button": "新增"
+    },
+    "PERSON-ADD": {
+      "header": "輸入個案ID識別碼帶入個案資料(無ID請填下面表格)",
+      "keyIn": "帶入個案資料",
+      "system": "使用系統前,請輸入個案資料",
+      "name": "個案姓名",
+      "height": "身高",
+      "weight": "體重",
+      "birthday": "生日:",
+      "team": "團隊名稱",
+      "button": "新增個案",
+      "disease": "主要疾病"
+    }
+  },
+  "CarePlan": {
+    "TITLE": "照顧計畫"
+  },
+  "Record": "記錄個案",
+  "self": "家庭照顧者",
+  "careGiver": "照顧服務員",
+  "registered nurse":"護士/護理師",
+  "nurse practitioner": "(專科）護理師",
+  "medical doctor": "醫師",
+  "pharmacist": "藥師",
+  "physical therapist": "物理治療師",
+  "respiratory therapist": "呼吸治療師",
+  "occupational therapist": "職能治療師",
+  "speech therapist": "語言治療師",
+  "radiographer": "醫事放射師",
+  "psychologist": "心理師",
+  "dietician": "營養師",
+  "socialWorker": "社會工作師",
+  "paramedic": "輔助醫護人員",
+  "others": "其他人員",
+
+  "urine-yellow": "琥珀色、黃色或淡黃色(正常)",
+  "urine-transparent": "無色",
+  "urine-milky": "乳白色",
+  "urine-whiteSticky": "白色黏液狀",
+  "urine-strongBrownColor": "濃茶色",
+  "urine-orange": "橘色、黃橙色",
+  "urine-tan": "棕褐色、醬油色",
+  "urine-red": "紅色(血尿)",
+  "urine-black": "黑色",
+  "urine-green": "綠色、藍綠色",
+  "urine-reddishBrown": "紅棕色、黑褐色",
+  "urine-purple": "紫色",
+  "urine-other": "其他",
+
+  "stool-tan": "黃褐色、棕色、黃色或金黃色(正常)",
+  "stool-green": "綠色",
+  "stool-tarry": "柏油便",
+  "stool-red": "紅色",
+  "stool-surface-blood": "表面鮮血、點狀血斑",
+  "stool-chocolate": "巧克力色",
+  "stool-pus-and-blood": "膿血",
+  "stool-brown-black": "棕黑色",
+  "stool-lightBrown": "淡棕色",
+  "stool-yellow": "黃色",
+  "stool-offWhite": "灰白色",
+  "stool-other": "其他",
+
+  "breakfast": "早餐",
+  "lunch": "午餐",
+  "dinner": "晚餐",
+  "snack": "點心",
+
+  "HEADER": {
+    "home": "首頁",
+    "contact": "網站建議"
+  }
+}

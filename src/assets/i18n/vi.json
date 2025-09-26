@@ -1,0 +1,135 @@
+{
+  "welcomeMessage": "Cảm ơn bạn đã tham gia, {{ firstName }}! Rất vui khi có bạn ở đây!",
+  "login": {
+    "username": "Nhập tên của bạn",
+    "password": "Vui lòng nhập mật khẩu",
+    "forgetpass": "Quên mật khẩu",
+    "regist": "Đăng ký thành viên mới",
+    "button": "Đăng nhập",
+    "session": "Bắt đầu hành trình chăm sóc của bạn"
+  },
+  "regist": {
+    "already": "Đã có thành viên",
+    "button": "Đăng ký"
+  },
+  "forget": {
+    "forget": "Quên mật khẩu? Vui lòng nhập email để gửi lại mật khẩu",
+    "button": "Gửi",
+    "login": "Đăng nhập"
+  },
+  "signInTitle": "Sổ tay chăm sóc",
+  "dashboardTitle": "Bảng điều khiển",
+  "dashboard2Title": "Bảng điều khiển 2",
+  "Activity": {
+    "TITLE": "Dữ liệu hồ sơ",
+    "SHOW": {
+      "careThePerson": "Vui lòng chọn người được chăm sóc",
+      "idJoin": "(Tham gia nhóm bằng ID bệnh nhân)",
+      "height": "Chiều cao:",
+      "weight": "Cân nặng:",
+      "age": "Tuổi:",
+      "ageNull": "Trống",
+      "eat": "Ăn uống",
+      "record": "Ghi chép",
+      "water": "Lượng nước",
+      "toilet": "Đi vệ sinh",
+      "exercise": "Tập thể dục",
+      "vital": "Dấu hiệu sinh tồn",
+      "handover": "Bàn giao điều dưỡng",
+      "disease": "Bệnh chính",
+      "": "",
+      "": "",
+      "": "",
+      "COMPONENT": {
+        "activity": {
+          "exercise": "Ghi lại bài tập, tổng thời gian tập thể dục {{howLong}} phút",
+          "water": "Ghi lại lượng nước uống, tổng lượng nước uống {{volume}} ml",
+          "meal": "Ghi lại bữa ăn, {{mealType}} tổng {{volume}} cal",
+          "toilet": "Ghi lại bài tiết, màu nước tiểu {{urineColor}}, lượng nước tiểu {{urineVolume}} ml, màu phân {{stoolColor}}, lượng phân {{stoolVolume}} (g)"
+        }
+      }
+    },
+    "ADD": {
+      "form-header": "Điền biểu mẫu hỗ trợ tự lập",
+      "exercise": "Tập thể dục (phút):",
+      "water": "Lượng nước uống (ml):",
+      "meal-type": "Loại bữa ăn:",
+      "meal-volume": "Lượng thức ăn (cal):",
+      "urine-color": "Màu nước tiểu:",
+      "urine-volume": "Lượng nước tiểu (ml):",
+      "stool-color": "Màu phân:",
+      "stool-volume": "Lượng phân (g):",
+      "recordDate": "Thời gian ghi chép:",
+      "button": "Thêm"
+    },
+    "PERSON-ADD": {
+      "header": "Nhập mã định danh ID bệnh nhân để lấy dữ liệu bệnh nhân (nếu không có ID, vui lòng điền vào biểu mẫu bên dưới)",
+      "keyIn": "Lấy dữ liệu bệnh nhân",
+      "system": "Trước khi sử dụng hệ thống, vui lòng nhập dữ liệu bệnh nhân",
+      "name": "Họ và tên bệnh nhân",
+      "height": "Chiều cao",
+      "weight": "Cân nặng",
+      "birthday": "Ngày sinh:",
+      "team": "Tên nhóm",
+      "button": "Thêm bệnh nhân",
+      "disease": "Bệnh chính"
+    }
+  },
+  "CarePlan": {
+    "TITLE": "Kế hoạch chăm sóc"
+  },
+  "Record": "Ghi chép hồ sơ",
+  "self": "Người chăm sóc gia đình",
+  "careGiver": "Nhân viên chăm sóc",
+  "registered nurse": "Y tá",
+  "nurse practitioner": "Y tá chuyên khoa",
+  "medical doctor": "Bác sĩ",
+  "pharmacist": "Dược sĩ",
+  "physical therapist": "Chuyên viên vật lý trị liệu",
+  "respiratory therapist": "Chuyên viên trị liệu hô hấp",
+  "occupational therapist": "Chuyên viên trị liệu nghề nghiệp",
+  "speech therapist": "Chuyên viên trị liệu ngôn ngữ",
+  "radiographer": "Kỹ thuật viên X-quang",
+  "psychologist": "Nhà tâm lý học",
+  "dietician": "Chuyên gia dinh dưỡng",
+  "socialWorker": "Nhân viên công tác xã hội",
+  "paramedic": "Nhân viên y tế khẩn cấp",
+  "others": "Nhân viên khác",
+
+  "urine-yellow": "Màu hổ phách, vàng hoặc vàng nhạt(Bình thường)",
+  "urine-transparent": "Không màu",
+  "urine-milky": "Màu trắng sữa",
+  "urine-whiteSticky": "Dạng nhầy trắng",
+  "urine-strongBrownColor": "Màu trà đậm",
+  "urine-orange": "Màu cam, vàng cam",
+  "urine-tan": "Màu nâu, màu nước tương",
+  "urine-red": "Màu đỏ (tiểu ra máu)",
+  "urine-black": "Màu đen",
+  "urine-green": "Màu xanh lá cây, xanh lục lam",
+  "urine-reddishBrown": "Màu đỏ nâu, nâu đen",
+  "urine-purple": "Màu tím",
+  "urine-other": "Khác",
+
+  "stool-tan": "Màu nâu vàng, nâu, vàng hoặc vàng kim(Bình thường)",
+  "stool-green": "Màu xanh lá cây",
+  "stool-tarry": "Phân màu nhựa đường",
+  "stool-red": "Màu đỏ",
+  "stool-surface-blood": "Máu tươi trên bề mặt, đốm máu",
+  "stool-chocolate": "Màu sô-cô-la",
+  "stool-pus-and-blood": "Mủ và máu",
+  "stool-brown-black": "Màu nâu đen",
+  "stool-lightBrown": "Màu nâu nhạt",
+  "stool-yellow": "Màu vàng",
+  "stool-offWhite": "Màu trắng xám",
+  "stool-other": "Khác",
+
+  "breakfast": "bữa sáng",
+  "lunch": "Bữa trưa",
+  "dinner": "bữa tối",
+  "snack": "đồ ăn vặt",
+
+  "HEADER": {
+    "home": "trang chủ",
+    "contact": "Đề xuất trang web"
+  }
+}

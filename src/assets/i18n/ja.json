@@ -1,0 +1,135 @@
+{
+  "welcomeMessage": "参加してくれてありがとう, {{ firstName }}! 参加してくれて嬉しいです!",
+  "login": {
+    "username": "あなたの名前を入力してください",
+    "password": "パスワードを入力してください",
+    "forgetpass": "パスワードを忘れた",
+    "regist": "新規会員登録",
+    "button": "ログイン",
+    "session": "ケアの旅を始めましょう"
+  },
+  "regist": {
+    "already": "既に会員です",
+    "button": "登録"
+  },
+  "forget": {
+    "forget": "パスワードをお忘れですか？メールアドレスを入力してパスワードを再送してください",
+    "button": "送信",
+    "login": "ログイン"
+  },
+  "signInTitle": "ケアノート",
+  "dashboardTitle": "ダッシュボード",
+  "dashboard2Title": "ダッシュボード２",
+  "Activity": {
+    "TITLE": "ケースデータ",
+    "SHOW": {
+      "careThePerson": "ケア対象を選択してください",
+      "idJoin": "(患者IDでチームに参加)",
+      "height": "身長：",
+      "weight": "体重：",
+      "age": "年齢：",
+      "ageNull": "空欄",
+      "eat": "食事",
+      "record": "記録",
+      "water": "水分",
+      "toilet": "排泄",
+      "exercise": "運動",
+      "vital": "バイタルサイン",
+      "handover": "看護引き継ぎ",
+      "disease": "主な病気",
+      "": "",
+      "": "",
+      "": "",
+      "COMPONENT": {
+        "activity": {
+          "exercise": "運動を記録、合計運動時間 {{howLong}} 分",
+          "water": "水分摂取を記録、合計水分摂取量 {{volume}} ml",
+          "meal": "食事を記録、{{mealType}} 合計 {{volume}} cal",
+          "toilet": "排泄を記録、尿の色 {{urineColor}}、尿量 {{urineVolume}} ml、便の色 {{stoolColor}}、便の量 {{stoolVolume}} (g)"
+        }
+      }
+    },
+    "ADD": {
+      "form-header": "自立支援フォーム記入",
+      "exercise": "運動（分）:",
+      "water": "水分摂取量（ml）:",
+      "meal-type": "食事の種類:",
+      "meal-volume": "食事量（cal）:",
+      "urine-color": "尿の色:",
+      "urine-volume": "尿の量（ml）:",
+      "stool-color": "便の色:",
+      "stool-volume": "便の量（g）:",
+      "recordDate": "記録時間:",
+      "button": "追加"
+    },
+    "PERSON-ADD": {
+      "header": "ケースIDを入力してケースデータをインポート（IDがない場合は以下のフォームに記入してください）",
+      "keyIn": "ケースデータをインポート",
+      "system": "システムを使用する前に、ケースデータを入力してください",
+      "name": "ケース名",
+      "height": "身長",
+      "weight": "体重",
+      "birthday": "誕生日:",
+      "team": "チーム名",
+      "button": "ケースを追加",
+      "disease": "主な病気"
+    }
+  },
+  "CarePlan": {
+    "TITLE": "ケアプラン"
+  },
+  "Record": "ケース記録",
+  "self": "家族介護者",
+  "careGiver": "介護スタッフ",
+  "registered nurse": "看護師",
+  "nurse practitioner": "専門看護師",
+  "medical doctor": "医師",
+  "pharmacist": "薬剤師",
+  "physical therapist": "理学療法士",
+  "respiratory therapist": "呼吸療法士",
+  "occupational therapist": "作業療法士",
+  "speech therapist": "言語聴覚士",
+  "radiographer": "放射線技師",
+  "psychologist": "心理士",
+  "dietician": "栄養士",
+  "socialWorker": "社会福祉士",
+  "paramedic": "救急救命士",
+  "others": "その他のスタッフ",
+
+  "urine-yellow": "琥珀色、黄色、淡黄色(普通)",
+  "urine-transparent": "無色",
+  "urine-milky": "乳白色",
+  "urine-whiteSticky": "白い粘液状",
+  "urine-strongBrownColor": "濃い茶色",
+  "urine-orange": "オレンジ色、黄橙色",
+  "urine-tan": "茶褐色、醤油色",
+  "urine-red": "赤色（血尿）",
+  "urine-black": "黒色",
+  "urine-green": "緑色、青緑色",
+  "urine-reddishBrown": "赤褐色、黒褐色",
+  "urine-purple": "紫色",
+  "urine-other": "その他",
+
+  "stool-tan": "黄褐色、茶色、黄色、金色(普通)",
+  "stool-green": "緑色",
+  "stool-tarry": "タール便",
+  "stool-red": "赤色",
+  "stool-surface-blood": "表面に鮮血、点状の血斑",
+  "stool-chocolate": "チョコレート色",
+  "stool-pus-and-blood": "膿と血",
+  "stool-brown-black": "茶黒色",
+  "stool-lightBrown": "淡い茶色",
+  "stool-yellow": "黄色",
+  "stool-offWhite": "灰白色",
+  "stool-other": "その他",
+
+  "breakfast": "朝食",
+  "lunch": "ランチ",
+  "dinner": "夕食",
+  "snack": "スナック",
+
+  "HEADER": {
+    "home": "ホームページ",
+    "contact": "ウェブサイトのご提案"
+  }
+}

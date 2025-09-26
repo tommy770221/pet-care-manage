@@ -1,0 +1,135 @@
+{
+  "welcomeMessage": "Thanks for joining, {{ firstName }}! It's great to have you!",
+  "login": {
+    "username": "Enter your user name",
+    "password": "Password here",
+    "forgetpass": "I forgot my password",
+    "regist": "Register a new membership",
+    "button": "Sign In",
+    "session": "Start Your Care Journey"
+  },
+  "regist": {
+    "already": "I already have a membership",
+    "button": " Register"
+  },
+  "forget": {
+    "forget": "You forgot your password? Here you can easily retrieve a new password.",
+    "button": "Request new password",
+    "login": "Login"
+  },
+  "signInTitle": "Care Note",
+  "dashboardTitle": "Dashboard",
+  "dashboard2Title": "Dashboard2 ",
+  "Activity": {
+    "TITLE": "Patient Profile",
+    "SHOW": {
+      "careThePerson": "Please select the person to care for",
+      "idJoin": "(patient ID used to join the team)",
+      "height": "Height:",
+      "weight": "Weight:",
+      "age": "Age:",
+      "ageNull": "null value",
+      "eat": "diet",
+      "record": "record",
+      "water": "water",
+      "toilet": "excretion",
+      "exercise": "exercise",
+      "vital": "vital signs",
+      "handover": "nursing handover",
+      "disease": "Primary disease",
+      "": "",
+      "": "",
+      "": "",
+      "COMPONENT": {
+        "activity": {
+          "exercise": "Record exercise, total exercise time {{howLong}} minutes",
+          "water": "Record water intake, total water intake {{volume}} ml",
+          "meal": "Record meal, {{mealType}} total {{volume}} cal",
+          "toilet": "Record excretion, urine color {{urineColor}}, urine volume {{urineVolume}} ml , stool color {{stoolColor}}, stool volume {{stoolVolume}} (g)"
+        }
+      }
+    },
+    "ADD": {
+      "form-header": "Self-support Form Filling",
+      "exercise": "Exercise (minutes):",
+      "water": "Water intake (ml):",
+      "meal-type": "Meal type:",
+      "meal-volume": "Meal volume (cal):",
+      "urine-color": "Urine color:",
+      "urine-volume": "Urine volume (ml):",
+      "stool-color": "Stool color:",
+      "stool-volume": "Stool volume (g):",
+      "recordDate": "Record time:",
+      "button": "Add"
+    },
+    "PERSON-ADD": {
+      "header": "Enter the case ID to import case data (if no ID, please fill in the form below)",
+      "keyIn": "Import case data",
+      "system": "Before using the system, please enter case data",
+      "name": "Case name",
+      "height": "Height",
+      "weight": "Weight",
+      "birthday": "Birthday:",
+      "team": "Team name",
+      "button": "Add case",
+      "disease": "Primary disease"
+    }
+  },
+  "CarePlan": {
+    "TITLE": "Care Plan"
+  },
+  "Record": "Record Case",
+  "self": "self caregiver",
+  "careGiver": "careGiver",
+  "registered nurse":"registered nurse",
+  "nurse practitioner": "nurse practitioner",
+  "medical doctor": "medical doctor",
+  "pharmacist": "pharmacist",
+  "physical therapist": "physical therapist",
+  "respiratory therapist": "respiratory therapist",
+  "occupational therapist": "occupational therapist",
+  "speech therapist": "speech therapist",
+  "radiographer": "radiographer",
+  "psychologist": "psychologist",
+  "dietician": "dietician",
+  "socialWorker": "socialWorker",
+  "paramedic": "paramedic",
+  "others": "others",
+
+  "urine-yellow": "Amber, yellow, or light yellow(Normal)",
+  "urine-transparent": "Colorless",
+  "urine-milky": "Milky white",
+  "urine-whiteSticky": "White and sticky",
+  "urine-strongBrownColor": "Dark brown",
+  "urine-orange": "Orange",
+  "urine-tan": "Tan, amber",
+  "urine-red": "Red (hematuria)",
+  "urine-black": "Black",
+  "urine-green": "Green, blue-green",
+  "urine-reddishBrown": "Reddish-brown, dark brown",
+  "urine-purple": "Purple",
+  "urine-other": "Other",
+
+  "stool-tan": "Tan, brown, yellow, or golden yellow(Normal)",
+  "stool-green": "Green",
+  "stool-tarry": "Tarry",
+  "stool-red": "Red",
+  "stool-surface-blood": "Fresh blood on the surface, blood spots",
+  "stool-chocolate": "Chocolate",
+  "stool-pus-and-blood": "Pus and blood",
+  "stool-brown-black": "Brown-black",
+  "stool-lightBrown": "Light brown",
+  "stool-yellow": "Yellow",
+  "stool-offWhite": "Off-white",
+  "stool-other": "Other",
+
+  "breakfast": "breakfast",
+  "lunch": "lunch",
+  "dinner": "dinner",
+  "snack": "snack",
+
+  "HEADER": {
+    "home": "Home",
+    "contact": "Contact"
+  }
+}
