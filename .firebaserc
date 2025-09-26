@@ -1,5 +1,8 @@
 {
   "projects": {
-    "default": "admin-lte-3"
-  }
+    "default": "pet-care-note",
+    "y": "pet-care-note"
+  },
+  "targets": {},
+  "etags": {}
 }
