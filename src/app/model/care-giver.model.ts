@@ -5,9 +5,7 @@ export class CareGiver {
     birthday: Timestamp;
     email: string;
     userID: string;
-    careTeams: string[];
-    tempCareTeams: string[];
-    primaryCarePersonId:string;
+    pets: string[];
     creatDate: Timestamp=Timestamp.now();
     role:string;
 }

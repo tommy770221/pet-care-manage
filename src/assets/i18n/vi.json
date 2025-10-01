@@ -17,6 +17,13 @@
     "button": "Gửi",
     "login": "Đăng nhập"
   },
+  "buttonTab":{
+    "tab1": "首頁",
+    "tab2": "健康",
+    "tab3": "紀錄",
+    "tab4": "日曆",
+    "tab5": "儀表板"
+  },
   "signInTitle": "Sổ tay chăm sóc",
   "dashboardTitle": "Bảng điều khiển",
   "dashboard2Title": "Bảng điều khiển 2",

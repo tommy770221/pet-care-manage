@@ -1,0 +1,62 @@
+<!-- dashboard.component.html -->
+<div>
+    <app-content-header [title]="'dashboardTitle' | translate" ></app-content-header>
+
+    <section class="content">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-6 col-12">
+                    <app-small-box
+                        [title]="'寵物管理'"
+                        [text]="''"
+                        [navigateTo]="'/pets/pets-management'"
+                        [variant]="'color1'"
+                        [icon]="{content: faCartShopping}"
+                    ></app-small-box>
+                </div>
+                <div class="col-lg-6 col-12">
+                    <app-small-box
+                        [title]="'餵食計畫'"
+                        [text]="''"
+                        [navigateTo]="'/dementiability/part-one/dementiability-meeting-agenda'"
+                        [variant]="'color2'"
+                        [icon]="{content: faChartSimple}"
+                    ></app-small-box>
+                </div>
+                <div class="col-lg-6 col-12">
+                    <app-small-box
+                        [title]="'體重生理'"
+                        [text]="''"
+                        [navigateTo]="'/dementiability/part-one/dementiability-meeting-agenda'"
+                        [variant]="'color3'"
+                        [icon]="{content: faChartSimple}"
+                    ></app-small-box>
+                </div>
+                <div class="col-lg-6 col-12">
+                    <app-small-box
+                        [title]="'散步活動'"
+                        [text]="''"
+                        [navigateTo]="'/dementiability/part-one/rounds-tracking-tool'"
+                        [variant]="'color4'"
+                        [icon]="{content: faUserPlus}"
+                    ></app-small-box>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-6 col-12">
+                    <app-small-box
+                        [title]="'巡查追蹤工具'"
+                        [text]="''"
+                        [navigateTo]="'/dementiability/part-one/dementiability-dementia-info'"
+                        [variant]="'color5'"
+                        [icon]="{content: faCartShopping}"
+                    ></app-small-box>
+                </div>
+            </div> 
+
+        
+            
+        </div>
+    </section>
+</div>

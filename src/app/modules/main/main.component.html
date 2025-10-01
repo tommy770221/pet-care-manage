@@ -9,6 +9,24 @@
     <router-outlet></router-outlet>
 </div>
 
+<nav class="tabbar">
+    <a routerLink="/home" routerLinkActive="active">
+      <i class="fa fa-home"></i><br>{{ 'buttonTab.tab1'|translate }}
+    </a>
+    <a routerLink="/pet-health" routerLinkActive="active">
+      <i class="fa fa-paw"></i><br>{{ 'buttonTab.tab2'|translate }}
+    </a>
+    <a routerLink="/pets/pets-record" routerLinkActive="active">
+      <i class="fa fa-plus"></i><br>{{ 'buttonTab.tab3'|translate }}
+    </a>
+    <a routerLink="/calendar" routerLinkActive="active">
+        <i class="fa fa-calendar-alt"></i><br>{{ 'buttonTab.tab4'|translate }}
+      </a>
+    <a routerLink="/dashboard" routerLinkActive="active">
+      <i class="fa fa-clipboard"></i><br>{{ 'buttonTab.tab5'|translate }}
+    </a>
+  </nav>
+
 <app-footer *ngIf="appLoaded"></app-footer>
 <app-control-sidebar *ngIf="appLoaded"></app-control-sidebar>
 <div

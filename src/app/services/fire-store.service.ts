@@ -36,5 +36,15 @@ export class FireStoreService {
     saveOne(url: string, data: any) {
         this.angularFirestore.doc(url).set({...data})
     }
+
+    updateOne(url:string ,data: any){
+        this.angularFirestore.doc(url).update({...data})
+            .then(() => {
+                console.log('Document successfully updated!');
+            })
+            .catch((error) => {
+                console.error('Error updating document: ', error);
+            });
+      }
 }
 

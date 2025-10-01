@@ -2,6 +2,22 @@ import {Component, HostBinding, Input, OnInit} from '@angular/core';
 import {IconDefinition} from '@fortawesome/angular-fontawesome';
 
 export type VARIANT_TYPES =
+    | 'color1'
+    | 'color2'
+    | 'color3'
+    | 'color4'
+    | 'color5'
+    | 'color6'
+    | 'color7'
+    | 'color8'
+    | 'color9'
+    | 'color10'
+    | 'color11'
+    | 'color12'
+    | 'color13'
+    | 'color14'
+    | 'color15'
+    | 'color16'
     | 'primary'
     | 'secondary'
     | 'success'
@@ -37,7 +53,7 @@ export class InfoBoxComponent implements OnInit {
     @HostBinding('class') class;
 
     ngOnInit() {
-        this.class = `info-box bg-${this.variant}`;
+        this.class = `info-box petColor-${this.variant}`;
         this.iconVariant = this.icon?.variant || this.variant;
         this.progressBarVariant = this.progressBar?.variant || this.variant;
     }

@@ -16,6 +16,9 @@ import {KanbanComponent} from '@pages/kanban/kanban/kanban.component';
 import {SuggestionComponent} from "@pages/suggestion/suggestion.component";
 import { co } from '@fullcalendar/core/internal-common';
 import path from 'path';
+import { PetsManagementComponent } from '@pages/pets/pets-management/pets-management.component';
+import { PetHealthComponent } from '@pages/health/pet-health/pet-health.component';
+import { PetsRecordComponent } from '@pages/pets/pets-record/pets-record.component';
 
 const routes: Routes = [
     {
@@ -51,6 +54,23 @@ const routes: Routes = [
             {
               path: 'dashboard',
               component: DashboardComponent
+            },
+            {
+                path: 'pets',
+                children: [
+                    {
+                        path: 'pets-management',
+                        component: PetsManagementComponent
+                    },
+                    {
+                        path: 'pets-record',
+                        component: PetsRecordComponent
+                    }
+                ]
+            },
+            {
+                path: 'pet-health',
+                component: PetHealthComponent
             },
             {
                 path: '',

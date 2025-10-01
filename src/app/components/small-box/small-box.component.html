@@ -2,7 +2,7 @@
     <h4>{{ title }}</h4>
     <h5>{{ text }}</h5>
 </div>
-<span class="icon" [ngClass]="icon?.variant ? 'bg-' + icon.variant : ''">
+<span class="icon" [ngClass]="icon?.variant ? 'petColor-' + icon.variant : ''">
     <fa-icon *ngIf="icon?.content" [icon]="icon?.content"></fa-icon>
 </span>
 <!-- <a [routerLink]="navigateTo">

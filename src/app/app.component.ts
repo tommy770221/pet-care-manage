@@ -1,15 +1,17 @@
-import {Component} from '@angular/core';
+import {Component, OnInit} from '@angular/core';
 import {Router, Event, NavigationEnd} from '@angular/router';
 import {environment} from 'environments/environment';
 import {GoogleAnalyticsService} from 'ngx-google-analytics';
 import {TranslateService} from "@ngx-translate/core";
+import { distinctUntilChanged } from 'rxjs';
+declare let ga: Function;
 
 @Component({
     selector: 'app-root',
     templateUrl: './app.component.html',
     styleUrls: ['./app.component.scss']
 })
-export class AppComponent {
+export class AppComponent implements OnInit {
     constructor(
         private router: Router,
         protected $gaService: GoogleAnalyticsService,
@@ -20,7 +22,10 @@ export class AppComponent {
                 event instanceof NavigationEnd &&
                 environment.NODE_ENV === 'production'
             ) {
-                this.$gaService.pageView(event.url);
+                this.$gaService.pageView("/#/"+event.urlAfterRedirects);
+                console.log('pageView: ', event.urlAfterRedirects);
+                ga('set', 'page', event.urlAfterRedirects);
+                ga('send', 'pageview');
             }
         });
       const browserLang = navigator.language;
@@ -44,5 +49,9 @@ export class AppComponent {
         }
       }
 
+    }
+
+    ngOnInit() {
+      
     }
 }

@@ -1,0 +1,37 @@
+<div class="container mt-4">
+    <h2>{{ petId ? '編輯寵物' : '新增寵物' }}</h2>
+    <form [formGroup]="petForm" (ngSubmit)="savePet()" class="mt-3">
+  
+      <div class="mb-3">
+        <label class="form-label">名字</label>
+        <input type="text" class="form-control" formControlName="name">
+      </div>
+  
+      <div class="mb-3">
+        <label class="form-label">種類</label>
+        <select class="form-select" formControlName="type">
+          <option value="dog">狗</option>
+          <option value="cat">貓</option>
+          <option value="other">其他</option>
+        </select>
+      </div>
+  
+      <div class="mb-3">
+        <label class="form-label">品種</label>
+        <input type="text" class="form-control" formControlName="breed">
+      </div>
+  
+      <div class="mb-3">
+        <label class="form-label">生日</label>
+        <input type="date" class="form-control" formControlName="birthday">
+      </div>
+  
+      <div class="mb-3">
+        <label class="form-label">照片網址</label>
+        <input type="text" class="form-control" formControlName="photoUrl">
+      </div>
+  
+      <button type="submit" class="btn btn-success">儲存</button>
+      <a routerLink="/pets" class="btn btn-secondary ms-2">取消</a>
+    </form>
+  </div>

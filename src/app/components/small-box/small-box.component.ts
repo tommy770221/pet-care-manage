@@ -21,7 +21,7 @@ export class SmallBoxComponent implements OnInit {
     constructor(private router: Router) {}
 
     ngOnInit(): void {
-        this.class = `small-box bg-${this.variant}`;
+        this.class = `small-box petColor-${this.variant}`;
     }
 
     public getLoadingPropType(): 'light' | 'dark' {

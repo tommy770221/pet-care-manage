@@ -43,7 +43,7 @@ import {authReducer} from './store/auth/reducer';
 import {uiReducer} from './store/ui/reducer';
 import {ProfabricComponentsModule} from '@profabric/angular-components';
 import {SidebarSearchComponent} from './components/sidebar-search/sidebar-search.component';
-import {NgxGoogleAnalyticsModule} from 'ngx-google-analytics';
+import {NgxGoogleAnalyticsModule,NgxGoogleAnalyticsRouterModule} from 'ngx-google-analytics';
 import {environment} from 'environments/environment';
 import {ActivityTabComponent} from './pages/profile/activity-tab/activity-tab.component';
 import {TimelineTabComponent} from './pages/profile/timeline-tab/timeline-tab.component';
@@ -83,6 +83,10 @@ import {TranslateHttpLoader} from '@ngx-translate/http-loader';
 import {TranslateLoader, TranslateModule} from '@ngx-translate/core';
 import { SuggestionComponent } from './pages/suggestion/suggestion.component';
 import { REGION } from '@angular/fire/compat/functions';
+import { SuggestionHeaderComponent } from './modules/main/header/suggestion-header/suggestion-header.component';
+import { PetsManagementComponent } from './pages/pets/pets-management/pets-management.component';
+import { PetHealthComponent } from './pages/health/pet-health/pet-health.component';
+import { PetsRecordComponent } from './pages/pets/pets-record/pets-record.component';
 
 //registerLocaleData(localeEn, 'en-EN');
 
@@ -121,6 +125,10 @@ import { REGION } from '@angular/fire/compat/functions';
         CalendarComponent,
         KanbanComponent,
         SuggestionComponent,
+        SuggestionHeaderComponent,
+        PetsManagementComponent,
+        PetHealthComponent,
+        PetsRecordComponent,
     ],
     bootstrap: [AppComponent],
     imports: [
@@ -137,6 +145,7 @@ import { REGION } from '@angular/fire/compat/functions';
             preventDuplicates: true
         }),
         NgxGoogleAnalyticsModule.forRoot(environment.GA_ID),
+        NgxGoogleAnalyticsRouterModule.forRoot({include: ['/#/login','/#/register','/#/dashboard','/#/profile','/#/pets','/#/pets-record','/#/pets-health','/#/calendar','/#/kanban','/#/suggestion']}),
         FontAwesomeModule,
         BsDatepickerModule.forRoot(),
         TranslateModule.forRoot({
@@ -163,7 +172,6 @@ import { REGION } from '@angular/fire/compat/functions';
         provideAuth(() => {
             return getAuth();
         }),
-        provideAnalytics(() => getAnalytics()),
         ScreenTrackingService,
         UserTrackingService,
         // provideAppCheck(() => {
@@ -179,7 +187,7 @@ import { REGION } from '@angular/fire/compat/functions';
         provideFunctions(() => getFunctions()),
         provideMessaging(() => getMessaging()),
         provideStorage(() => getStorage()),
-        { provide: REGION, useValue: 'asia-east1' }
+        { provide: REGION, useValue: 'asia-east1' },
     ]
 })
 export class AppModule {}

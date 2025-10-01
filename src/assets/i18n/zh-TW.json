@@ -17,6 +17,13 @@
     "button": "送出",
     "login": "登入"
   },
+  "buttonTab":{
+    "tab1": "首頁",
+    "tab2": "健康",
+    "tab3": "紀錄",
+    "tab4": "日曆",
+    "tab5": "儀表板"
+  },
   "signInTitle": "照顧筆記本",
   "dashboardTitle": "儀表板",
   "dashboard2Title": "儀表板２",
@@ -130,6 +137,6 @@
 
   "HEADER": {
     "home": "首頁",
-    "contact": "網站建議"
+    "contact": "許願池"
   }
 }
